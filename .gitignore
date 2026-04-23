@@ -12,3 +12,6 @@ Thumbs.db
 # Temporary files
 *.tmp
 .temp/
+.claude/rules/sdlc/
+.claude/quality-profiles/
+.sdlc/templates/
